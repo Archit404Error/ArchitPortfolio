@@ -149,7 +149,7 @@ export function Footer({ variant = "home", topHref, year }: FooterProps) {
               Set in Newsreader and Geist. Built with Next.js and Motion.
             </span>
             <a
-              href="https://github.com/Archit404Error/NewPersonalWebsite"
+              href="https://github.com/Archit404Error/ArchitPortfolio"
               target="_blank"
               rel="noreferrer"
               className="underline decoration-ink-700 underline-offset-4 transition-colors hover:text-brand-300 hover:decoration-brand-400"
