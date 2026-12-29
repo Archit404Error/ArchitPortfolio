@@ -25,6 +25,15 @@ export const bookStatusLabel: Record<BookStatus, string> = {
 
 export const bookshelf: Book[] = [
   {
+    title: "Atlas Shrugged",
+    author: "Ayn Rand",
+    status: "finished",
+    year: 2026,
+    rating: 5,
+    note: "The greatest book I've ever read. A treatise on the object of life.",
+    spine: "#d42502",
+  },
+  {
     title: "Moby Dick",
     author: "Herman Melville",
     status: "finished",
